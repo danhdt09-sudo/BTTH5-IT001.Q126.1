@@ -1,0 +1,40 @@
+# depslib dependency file v1.0
+1779188923 source:c:\data\important\oop\btth5\b2\cong_ty_vakaland.cpp
+	"cong_ty_vakaland.h"
+	"giao_dich_dat.h"
+	"giao_dich_nha_pho.h"
+	"giao_dich_can_ho.h"
+
+1779186916 c:\data\important\oop\btth5\b2\cong_ty_vakaland.h
+	<vector>
+	"giao_dich.h"
+
+1779186847 c:\data\important\oop\btth5\b2\giao_dich.h
+	<iostream>
+	<string>
+
+1779186863 c:\data\important\oop\btth5\b2\giao_dich_dat.h
+	"giao_dich.h"
+
+1779186889 c:\data\important\oop\btth5\b2\giao_dich_nha_pho.h
+	"giao_dich.h"
+
+1779186902 c:\data\important\oop\btth5\b2\giao_dich_can_ho.h
+	"giao_dich.h"
+
+1779186854 source:c:\data\important\oop\btth5\b2\giao_dich.cpp
+	"giao_dich.h"
+
+1779186908 source:c:\data\important\oop\btth5\b2\giao_dich_can_ho.cpp
+	"giao_dich_can_ho.h"
+
+1779186869 source:c:\data\important\oop\btth5\b2\giao_dich_dat.cpp
+	"giao_dich_dat.h"
+
+1779186894 source:c:\data\important\oop\btth5\b2\giao_dich_nha_pho.cpp
+	"giao_dich_nha_pho.h"
+
+1779188522 source:c:\data\important\oop\btth5\b2\main.cpp
+	"cong_ty_vakaland.h"
+	<iostream>
+

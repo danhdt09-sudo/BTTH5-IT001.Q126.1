@@ -1,0 +1,32 @@
+# depslib dependency file v1.0
+1779190607 source:c:\data\important\oop\btth5\b3\main.cpp
+	"truong_dai_hoc.h"
+
+1779190589 c:\data\important\oop\btth5\b3\truong_dai_hoc.h
+	<vector>
+	"sinh_vien.h"
+
+1779190528 c:\data\important\oop\btth5\b3\sinh_vien.h
+	<iostream>
+	<string>
+
+1779190980 source:c:\data\important\oop\btth5\b3\sinh_vien.cpp
+	"sinh_vien.h"
+
+1779191000 source:c:\data\important\oop\btth5\b3\sinh_vien_cao_dang.cpp
+	"sinh_vien_cao_dang.h"
+
+1779190543 c:\data\important\oop\btth5\b3\sinh_vien_cao_dang.h
+	"sinh_vien.h"
+
+1779191011 source:c:\data\important\oop\btth5\b3\sinh_vien_dai_hoc.cpp
+	"sinh_vien_dai_hoc.h"
+
+1779190573 c:\data\important\oop\btth5\b3\sinh_vien_dai_hoc.h
+	"sinh_vien.h"
+
+1779191022 source:c:\data\important\oop\btth5\b3\truong_dai_hoc.cpp
+	"truong_dai_hoc.h"
+	"sinh_vien_cao_dang.h"
+	"sinh_vien_dai_hoc.h"
+

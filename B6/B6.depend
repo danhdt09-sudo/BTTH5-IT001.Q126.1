@@ -1,0 +1,42 @@
+# depslib dependency file v1.0
+1779194929 source:c:\data\important\oop\btth5\b6\khach_hang.cpp
+	"khach_hang.h"
+
+1779194929 c:\data\important\oop\btth5\b6\khach_hang.h
+	<iostream>
+	<string>
+	<fstream>
+
+1779194929 source:c:\data\important\oop\btth5\b6\khach_hang_b.cpp
+	"khach_hang_b.h"
+
+1779194877 c:\data\important\oop\btth5\b6\khach_hang_b.h
+	"khach_hang.h"
+
+1779195090 source:c:\data\important\oop\btth5\b6\cong_ty_xyz.cpp
+	"cong_ty_xyz.h"
+	"khach_hang_a.h"
+	"khach_hang_b.h"
+	"khach_hang_c.h"
+
+1779194929 c:\data\important\oop\btth5\b6\cong_ty_xyz.h
+	<vector>
+	<string>
+	"khach_hang.h"
+
+1779194929 c:\data\important\oop\btth5\b6\khach_hang_a.h
+	"khach_hang.h"
+
+1779194929 c:\data\important\oop\btth5\b6\khach_hang_c.h
+	"khach_hang.h"
+
+1779195030 source:c:\data\important\oop\btth5\b6\khach_hang_a.cpp
+	"khach_hang_a.h"
+
+1779195110 source:c:\data\important\oop\btth5\b6\khach_hang_c.cpp
+	"khach_hang_c.h"
+
+1779194999 source:c:\data\important\oop\btth5\b6\main.cpp
+	"cong_ty_xyz.h"
+	<iostream>
+

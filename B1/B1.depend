@@ -1,0 +1,33 @@
+# depslib dependency file v1.0
+1779183816 source:c:\data\important\oop\btth5\b1\cong_ty.cpp
+	"cong_ty.h"
+	"nhan_vien_san_xuat.h"
+	"nhan_vien_van_phong.h"
+
+1779181936 c:\data\important\oop\btth5\b1\cong_ty.h
+	<vector>
+	"nhan_vien.h"
+
+1779173853 c:\data\important\oop\btth5\b1\nhan_vien.h
+	<iostream>
+	<string>
+
+1779173873 c:\data\important\oop\btth5\b1\nhan_vien_san_xuat.h
+	"nhan_vien.h"
+
+1779173892 c:\data\important\oop\btth5\b1\nhan_vien_van_phong.h
+	"nhan_vien.h"
+
+1779174000 source:c:\data\important\oop\btth5\b1\main.cpp
+	"cong_ty.h"
+	<iostream>
+
+1779173863 source:c:\data\important\oop\btth5\b1\nhan_vien.cpp
+	"nhan_vien.h"
+
+1779173883 source:c:\data\important\oop\btth5\b1\nhan_vien_san_xuat.cpp
+	"nhan_vien_san_xuat.h"
+
+1779173900 source:c:\data\important\oop\btth5\b1\nhan_vien_van_phong.cpp
+	"nhan_vien_van_phong.h"
+
